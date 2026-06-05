@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "installCommand": "cd painting-estimate-calculator && npm install",
+  "buildCommand": "cd painting-estimate-calculator && npm run build",
+  "outputDirectory": "painting-estimate-calculator/dist",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
